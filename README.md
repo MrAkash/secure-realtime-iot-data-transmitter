@@ -120,7 +120,7 @@ secure-realtime-iot-data-transmitter/
 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/secure-realtime-iot-data-transmitter.git
+[git clone https://github.com/your-username/secure-realtime-iot-data-transmitter.git](https://github.com/MrAkash/secure-realtime-iot-data-transmitter.git)
 ```
 
 2. Open the project in Arduino IDE
